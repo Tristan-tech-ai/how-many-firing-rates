@@ -17,6 +17,7 @@ in gerbil auditory-nerve fibres.
 | `paper/` | the paper (`how-many-firing-rates.pdf`) and its supporting text (`S1_Text.pdf`) |
 | `theory-checks/` | interval-arithmetic and numerical checks of the constants of Theorem 3 (`q1906`, `q1907`, `q1908`, `q1921`), of the finiteness proof in the supporting text (`q1945`), of the extension to a spontaneous count (`q1958`), and of the direction of asymmetry of the fitted curves (`q1960`) |
 | `count-law/` | the walk that locates count changes (`q1899`) and the states on both sides of them (`q1910`) |
+| `gaussian-counts/` | the computed counts of the Gaussian channel used by the count law (section "Computed counts of the Gaussian channel" of the Supplementary Material): the 138 count changes (`count_changes.csv`), 2668 stored optima (`stored-optima/`), and `check_gaussian_counts.py`, which prints every number of that section and draws its figure |
 | `proved-counts/` | the computer-assisted proof of a count (`q470_support_certificate.py`, `q481_tail_lemma.py`), the logs of every run, and the states they read |
 | `an-tests/` | the registered tests on auditory-nerve fibres and their outputs: shape (`q1925`, `q1932`, `q1935`, `q1957`), distinct rates (`q1926`, `q1930`, `q1937`, `q1939`, `q1950`, `q1953`, `q1956`), drift (`q1929`), variability of counts (`q1936`, `q1949`), synthetic controls (`q1941`), tables (`q1942`), and the earlier analyses the paper cites |
 | `registration-log/` | the public copy of the registration log, and `timestamps/` with the files that date it |
