@@ -37,7 +37,7 @@ s = np.linspace(-3, 3, 1201)
 F = norm.cdf(s)
 out = {"stimulus": "standard normal", "staircases": {}, "K_of_A": {}}
 plt.rcParams.update({"font.size": 10, "axes.labelsize": 10, "xtick.labelsize": 9, "ytick.labelsize": 9})   # 15 Oct 21:2x: draft reading 2, finding 17
-# 16 Oct 2026 (P2FIGFILES): PLOS figure rules: Arial, Times or Symbol at 8 to 12 pt, at most 7.5 in wide; TrueType embedded
+# fonts: Arial, Times or Symbol at 8 to 12 pt, at most 7.5 in wide; TrueType embedded
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Liberation Sans"], "mathtext.fontset": "custom",
                      "mathtext.rm": "Arial", "pdf.fonttype": 42})
 fig, (a1, a2, a3) = plt.subplots(1, 3, figsize=(7.5, 3.3))

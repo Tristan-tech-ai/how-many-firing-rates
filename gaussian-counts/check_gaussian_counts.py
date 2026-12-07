@@ -1,4 +1,4 @@
-"""check_gaussian_counts.py: the numbers and the figure of the section "Computed counts of the Gaussian channel" of S1 Text.
+"""check_gaussian_counts.py: the numbers and the figure of the section "Computed counts of the Gaussian channel" of the Supplementary Material.
 
 Gaussian channel with unit noise and input in [-a, a]. Data in this folder:
   count_changes.csv   138 half-lengths a at which the number of mass points of the capacity-achieving input changes from

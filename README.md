@@ -1,12 +1,14 @@
 # How many firing rates should a neuron use? Code, outputs and registration log
 
 Code, outputs and the dated registration log for the paper *How many firing rates should a neuron use? Infomax staircases for a
-given stimulus distribution and a test in the auditory nerve* by I Made Tristan Hope Firdaus (2026). The paper is in `paper/`.
+given stimulus distribution and a test in the auditory nerve* by I Made Tristan Hope Firdaus (2026). The paper itself is distributed through arXiv; its link is added here when arXiv
+announces it.
 
 The paper studies a sensory neuron whose spike count in a window is Poisson, with a mean between its spontaneous count and that count
 plus a peak count. It proves that the most informative tuning curve for a given stimulus distribution is a staircase whose steps sit at
-quantiles of the stimulus distribution (Proposition 1). It also proves that the number of steps grows at least like 0.056 times the
-two-thirds power of the peak count (Theorem 3). It states a conjectured law for the exact number of steps, with predictions written
+quantiles of the stimulus distribution (Proposition 1). It also proves that the number of steps grows at least like 1/40 times the
+two-thirds power of the peak count (Theorem 2); two of its steps, sharpened with interval arithmetic, raise the constant to 0.056
+(Appendix A). It states a conjectured law for the exact number of steps, with predictions written
 before they were computed. It then reports registered tests of the shape of rate-level functions and of the number of distinct rates
 in gerbil auditory-nerve fibres.
 
@@ -14,8 +16,7 @@ in gerbil auditory-nerve fibres.
 
 | folder | what it holds |
 |---|---|
-| `paper/` | the paper (`how-many-firing-rates.pdf`) and its supporting text (`S1_Text.pdf`) |
-| `theory-checks/` | interval-arithmetic and numerical checks of the constants of Theorem 3 (`q1906`, `q1907`, `q1908`, `q1921`), of the finiteness proof in the supporting text (`q1945`), of the extension to a spontaneous count (`q1958`), and of the direction of asymmetry of the fitted curves (`q1960`) |
+| `theory-checks/` | interval-arithmetic and numerical checks of the constants of Theorem 2 (`q1906`, `q1907`, `q1908`, `q1921`), of the finiteness proof for Conway-Maxwell-Poisson counts in Appendix B (`q1945`), of the extension to a spontaneous count in Appendix A.8 (`q1958`), and of the direction of asymmetry of the fitted curves (`q1960`) |
 | `count-law/` | the walk that locates count changes (`q1899`) and the states on both sides of them (`q1910`) |
 | `gaussian-counts/` | the computed counts of the Gaussian channel used by the count law (section "Computed counts of the Gaussian channel" of the Supplementary Material): the 138 count changes (`count_changes.csv`), 2668 stored optima (`stored-optima/`), and `check_gaussian_counts.py`, which prints every number of that section and draws its figure |
 | `proved-counts/` | the computer-assisted proof of a count (`q470_support_certificate.py`, `q481_tail_lemma.py`), the logs of every run, and the states they read |
@@ -62,8 +63,8 @@ earlier test, which are included.
 
 ## Figures
 
-`checks/figures/` holds the script of each figure of the paper (`fig_schematic.py` for Fig 1, `fig_rlf.py` for Fig 2, `fig_dk.py`
-for Fig 3, and `make_figs2.py` for the figures of the supporting text) and, as JSON, every value each figure plots. The scripts expect
+`checks/figures/` holds the script of each figure of the paper (`fig_schematic.py` for Figure 1, `fig_rlf.py` for Figure 2, `fig_dk.py`
+for Figure 3, and `make_figs2.py` for the figures of the Supplementary Material) and, as JSON, every value each figure plots. The scripts expect
 the folder layout of the original project: the stored outputs they read are those of `an-tests/` and `count-law/`, and their paths
 in the original project are listed in `checks/MANIFEST.json`.
 
@@ -101,7 +102,8 @@ with OpenSSL and with the OpenTimestamps client.
 
 `checks/FILES.md` lists every file that differs from the file written by the computation: comments removed from Python sources,
 absolute local folder names removed, and a few notes replaced. Each entry gives both hashes. `checks/MANIFEST.json` gives, for
-every file, its source, the hash of the copy here and the hash of the source file.
+every file outside `registration-log/` and `gaussian-counts/`, its source, the hash of the copy here and the hash of the source file. The
+files of `gaussian-counts/` are checked by `check_gaussian_counts.py` in that folder.
 
 ## License
 

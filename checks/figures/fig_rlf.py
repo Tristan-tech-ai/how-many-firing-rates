@@ -37,7 +37,7 @@ stair = r0 + np.array(sup["pts"])[idx]
 import matplotlib  # noqa: E402
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
-# 16 Oct 2026 (P2FIGFILES): PLOS figure rules: Arial, Times or Symbol at 8 to 12 pt, at most 7.5 in wide; TrueType embedded
+# fonts: Arial, Times or Symbol at 8 to 12 pt, at most 7.5 in wide; TrueType embedded
 plt.rcParams.update({"font.size": 9, "axes.labelsize": 9, "xtick.labelsize": 9, "ytick.labelsize": 9, "font.family": "sans-serif",
                      "font.sans-serif": ["Arial", "Liberation Sans"], "mathtext.fontset": "custom", "mathtext.rm": "Arial",
                      "pdf.fonttype": 42})

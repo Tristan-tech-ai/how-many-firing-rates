@@ -37,22 +37,22 @@
  {
   "path": "checks/figures/fig_dk.py",
   "source": "paper_neuron/fig_dk.py",
-  "size": 5330,
-  "sha256": "0c15f4289ed4146d9a59c08496cb3cebd4aa8ac836dd148958aabbd543808e6f",
+  "size": 5296,
+  "sha256": "3b4eb6f23685e76396e79d4f75f93df661a34a2d311304b30974b31c187cfe5c",
   "source_sha256": "fa634c1e8e6f08a33c643f829a7609bf954bca68dfa10caa69a474888fd95acf"
  },
  {
   "path": "checks/figures/fig_rlf.py",
   "source": "paper_neuron/fig_rlf.py",
-  "size": 4823,
-  "sha256": "5c3682d91fef621a71cc4cab462652b73a9cebff6f7d250ab2d4d4ffdcc1bdc1",
+  "size": 4789,
+  "sha256": "487f10572fa9d018a090353d5cf294bcf5e9c6c8423acb0d03f585fa3cf4d925",
   "source_sha256": "811cc0ddb5100caaae9ff42f6dbb4aa701fc3007eb151b3de9b2e0e303bde0ce"
  },
  {
   "path": "checks/figures/fig_schematic.py",
   "source": "paper_neuron/fig_schematic.py",
-  "size": 4960,
-  "sha256": "f855b0fe027ba08427abec9a812d71e27fbfbf6e061a92c0620719ab842835aa",
+  "size": 4930,
+  "sha256": "32bc10b7e4024938b710627888e29c84c7706eb68ff21e5eccca48c7118e1f99",
   "source_sha256": "006949b6a1a6b240e94bd46b809f7a1fb913be1f1afad604d90bf88f6a09e372"
  },
  {
@@ -152,13 +152,6 @@
   "size": 1244,
   "sha256": "6ea2481938a2d7b19c68d670033751cfed9cf8d033ec861b5dee1a39bd96c94e",
   "source_sha256": "075ce8c36adc6d3489f4f3729102846eea51c6fe7800ae47fe9573bc22033aa6"
- },
- {
-  "path": "paper/how-many-firing-rates.pdf",
-  "source": "paper_neuron/paper2_main.pdf",
-  "size": 563198,
-  "sha256": "704f0750427178e5dfd747870cad3cf53362c305e7de2a8a22d4d45da0d9dff9",
-  "source_sha256": "704f0750427178e5dfd747870cad3cf53362c305e7de2a8a22d4d45da0d9dff9"
  },
  {
   "path": "theory-checks/paper_neuron/q1906_out.txt",
@@ -565,13 +558,6 @@
   "size": 1476,
   "sha256": "24c1ca44b58ab177a2def00333899f31b67e66d8f8a9dead791860b2aa5be63d",
   "source_sha256": "24c1ca44b58ab177a2def00333899f31b67e66d8f8a9dead791860b2aa5be63d"
- },
- {
-  "path": "paper/S1_Text.pdf",
-  "source": "paper_neuron/supplement_p2.pdf",
-  "size": 307283,
-  "sha256": "22f93969d7f3cb24a7c696c199f3309a9d7d229058f8f733b1282203f989a8df",
-  "source_sha256": "22f93969d7f3cb24a7c696c199f3309a9d7d229058f8f733b1282203f989a8df"
  },
  {
   "path": "count-law/q1893_a25_walk.py",
