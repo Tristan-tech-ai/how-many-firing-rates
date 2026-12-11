@@ -1,8 +1,8 @@
 # How many firing rates should a neuron use? Code, outputs and registration log
 
 Code, outputs and the dated registration log for the paper *How many firing rates should a neuron use? Infomax staircases for a
-given stimulus distribution and a test in the auditory nerve* by I Made Tristan Hope Firdaus (2026). The paper itself is distributed through arXiv; its link is added here when arXiv
-announces it.
+given stimulus distribution and a test in the auditory nerve* by I Made Tristan Hope Firdaus (2026). The paper and its supplementary
+material are posted at https://doi.org/10.5281/zenodo.25083494.
 
 The paper studies a sensory neuron whose spike count in a window is Poisson, with a mean between its spontaneous count and that count
 plus a peak count. It proves that the most informative tuning curve for a given stimulus distribution is a staircase whose steps sit at
